@@ -1,12 +1,11 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        int og=x;
-        int sum=0;
+        int original=x;
+        int reverse=0;
         while(x>0){
-            int rem=x%10;
-            sum=sum*10+rem;
-            x=x/10;
+            reverse=reverse*10+x%10;
+            x/=10;
         }
-        return og==sum;
+        return (original==reverse)?true:false;
     }
 }
